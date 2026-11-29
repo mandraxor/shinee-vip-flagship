@@ -469,27 +469,36 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 5. BIOGRAPHY & PHILANTHROPY SPOTLIGHT */}
+      {/* 5. BIOGRAPHY & PROFILE SPOTLIGHT */}
       <section className="relative z-10 border-t border-white/10 py-20 sm:py-28">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="overflow-hidden rounded-3xl border border-[#d4af37]/45 bg-gradient-to-br from-[#161410] via-[#0f0f13] to-[#12100a] p-8 sm:p-12 lg:p-16">
             <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12">
               <div className="lg:col-span-7">
                 <span className="inline-flex items-center gap-2 rounded-full border border-[#d4af37]/40 bg-[#d4af37]/10 px-3.5 py-1 text-[10px] font-bold tracking-[0.24em] text-[#f6e6b4] uppercase">
-                  <Heart className="h-3.5 w-3.5 text-rose-500 fill-rose-500" />
-                  Montana Roots • Las Vegas Lights • Charity Mission
+                  <Crown className="h-3.5 w-3.5 text-[#d4af37]" />
+                  Montana Born • Vegas Established • Unmistakably SHINEE
                 </span>
                 <h2 className="font-serif mt-4 text-3xl font-semibold text-white sm:text-4xl lg:text-5xl">
-                  &ldquo;Animals Are Everything to Me&rdquo; — The Heart Behind
-                  the Glamour
+                  About <span className="gold-shimmer-text italic">SHINEE</span>
                 </h2>
-                <p className="mt-4 text-sm leading-relaxed text-zinc-300 sm:text-base">
-                  Beyond her international modeling spreads and stage performances,
-                  Shinee champions a deeply personal mission. Honoring a beloved pet
-                  lost to cruelty, she advocates vigorously for animal rights,
-                  shelter rehabilitation, and humane rescue charities across Nevada
-                  and Montana.
-                </p>
+                <div className="mt-4 space-y-3 text-sm leading-relaxed text-zinc-300 sm:text-base">
+                  <p className="font-serif text-lg italic text-[#f6e6b4]">
+                    Montana born. Vegas established. Unmistakably SHINEE.
+                  </p>
+                  <p>
+                    SHINEE is a Las Vegas entertainer, model, digital content creator and Maxim Cover Girl semifinalist with over six years of experience in the city’s renowned nightlife industry.
+                  </p>
+                  <p>
+                    Defined by sophisticated glamour, individuality and effortless playfulness, her signature presence is as captivating as her unmistakable blue eyes.
+                  </p>
+                  <p className="text-xs text-zinc-400">
+                    <strong className="text-[#f6e6b4]">SHINEELV.com</strong> is the official destination for her entertainment brand, bringing together nightlife appearances, social platforms and exclusive digital content.
+                  </p>
+                  <p className="font-serif text-base italic text-[#d4af37]">
+                    &ldquo;Beyond the lights. Beyond the ordinary.&rdquo;
+                  </p>
+                </div>
                 <div className="mt-6 flex flex-wrap items-center gap-4">
                   <Link
                     href="/bio"

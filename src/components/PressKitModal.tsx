@@ -102,12 +102,7 @@ export default function PressKitModal() {
                   Executive Summary
                 </h4>
                 <p className="mt-2 text-xs leading-relaxed text-zinc-300 sm:text-sm">
-                  Shinee is a nationally recognized glamour model and entertainer who
-                  rose to prominence as a Maxim Cover Girl Semi-Finalist. Her portfolio
-                  spans luxury resort swimwear campaigns, editorial high-fashion
-                  spreads, and private skyline couture. Beyond modeling, Shinee is an
-                  advocate for animal welfare charity organizations across Nevada and
-                  Montana.
+                  Montana born. Vegas established. Unmistakably SHINEE. SHINEE is a Las Vegas entertainer, model, digital content creator and Maxim Cover Girl semifinalist with over six years of experience in the city’s renowned nightlife industry. Defined by sophisticated glamour, individuality and effortless playfulness, her signature presence is as captivating as her unmistakable blue eyes. SHINEELV.com is the official destination for her entertainment brand, bringing together nightlife appearances, social platforms and exclusive digital content. Beyond the lights. Beyond the ordinary.
                 </p>
               </div>
 

@@ -554,24 +554,29 @@ export const VIP_MENU_ITEMS: VIPMenuItem[] = [
 ];
 
 export const BIO_NARRATIVE = {
-  fullName: "Shinee",
-  tagline: "Maxim Cover Girl Semi-Finalist • Glamour Icon • Animal Rights Advocate",
-  origin: "Montana Roots to Las Vegas Heights",
+  fullName: "SHINEE",
+  title: "About SHINEE",
+  tagline: "Montana born. Vegas established. Unmistakably SHINEE.",
+  punchline: "Beyond the lights. Beyond the ordinary.",
+  origin: "Montana Born • Vegas Established",
+  p1: "SHINEE is a Las Vegas entertainer, model, digital content creator and Maxim Cover Girl semifinalist with over six years of experience in the city’s renowned nightlife industry.",
+  p2: "Defined by sophisticated glamour, individuality and effortless playfulness, her signature presence is as captivating as her unmistakable blue eyes.",
+  p3: "SHINEELV.com is the official destination for her entertainment brand, bringing together nightlife appearances, social platforms and exclusive digital content.",
   storyIntro:
-    "Blending the untamed grit of her Montana upbringing with the dazzling, high-stakes glamour of Las Vegas, Shinee has established herself as a hypnotic force across high fashion, digital entertainment, and commercial glamour.",
+    "SHINEE is a Las Vegas entertainer, model, digital content creator and Maxim Cover Girl semifinalist with over six years of experience in the city’s renowned nightlife industry. Defined by sophisticated glamour, individuality and effortless playfulness, her signature presence is as captivating as her unmistakable blue eyes.",
   maximJourneyTitle: "The Maxim Cover Girl Journey (2024 & 2025)",
   maximJourneyBody:
     "Her official recognition as a Maxim Cover Girl Semi-Finalist catapulted her into the international spotlight. Featured across multiple prestigious Page 22 editorial spreads, Shinee captivated judges and global audiences alike with her piercing eyes, sculpted poise, and vibrant, electric energy. Now poised for even greater heights in 2025, she represents the pinnacle of modern luxury glamour.",
   philanthropyTitle: "“Animals Are Everything to Me” — A Mission of Pure Heart",
   philanthropyBody:
     "Behind the high-roller suites and couture gowns lies an unwavering commitment to charity. Having endured the heartbreaking loss of a beloved pet due to cruelty, Shinee dedicates a significant portion of her public platform and personal resources to animal rescue organizations, cruelty prevention advocacy, and shelter support. For Shinee, true glamour is meaningless without compassion.",
-  multidisciplinaryTitle: "Creative Vision: Modeling, Music & Fitness",
+  multidisciplinaryTitle: "Creative Vision: Modeling, Nightlife & Digital Content",
   multidisciplinaryBody:
-    "Shinee approaches her work as a multidisciplinary entertainer. In addition to her demanding modeling schedule and international photoshoots, she is deeply involved in music production, daily fitness regimes that keep her runway-ready, and curating an unmatched luxury experience for her private VIP members worldwide.",
+    "With over six years of experience in Las Vegas's world-renowned nightlife industry, Shinee approaches her work as a multifaceted entertainer, bringing together nightlife appearances, social platforms, high-fashion editorial modeling, and exclusive digital content.",
   stats: [
-    { label: "Maxim Recognition", value: "Semi-Finalist" },
+    { label: "Nightlife Experience", value: "6+ Years" },
+    { label: "Maxim Recognition", value: "Semifinalist" },
     { label: "Print Tearsheets", value: "4 Verified Spreads" },
-    { label: "VIP Vault Content", value: "500+ 4K Sets" },
     { label: "Base of Operation", value: "Las Vegas, NV" },
   ],
 };

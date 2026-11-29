@@ -34,15 +34,15 @@ export default function BioPage() {
           </div>
 
           <h1 className="font-serif mt-5 text-4xl font-bold tracking-tight text-white sm:text-6xl lg:text-7xl">
-            The Story of <span className="gold-shimmer-text italic">Shinee</span>
+            About <span className="gold-shimmer-text italic">SHINEE</span>
           </h1>
 
           <p className="mx-auto mt-4 max-w-2xl text-base font-medium tracking-[0.14em] text-[#e5e4e2] uppercase sm:text-lg">
-            {BIO_NARRATIVE.tagline}
+            Montana born. Vegas established. Unmistakably SHINEE.
           </p>
 
           <p className="mx-auto mt-3 max-w-2xl text-xs tracking-widest text-[#d4af37] uppercase">
-            {BIO_NARRATIVE.origin}
+            Beyond the lights. Beyond the ordinary.
           </p>
         </div>
 
@@ -63,33 +63,41 @@ export default function BioPage() {
                 Verified Icon Profile
               </p>
               <p className="font-serif text-lg font-semibold text-white">
-                Shinee
+                SHINEE
               </p>
               <p className="text-xs text-zinc-400">
-                Montana Native • Las Vegas Glamour • Animal Advocate
+                Montana Born • Vegas Established • Nightlife &amp; Glamour
               </p>
             </div>
           </div>
 
           <div className="lg:col-span-7">
             <span className="text-[10px] font-bold tracking-[0.22em] text-[#d4af37] uppercase">
-              The Journey
+              The Profile
             </span>
             <h2 className="font-serif mt-2 text-3xl font-bold text-white sm:text-4xl">
-              From Big Sky Country to the Las Vegas Strip
+              Montana born. Vegas established.
+              <span className="gold-shimmer-text block italic">Unmistakably SHINEE.</span>
             </h2>
 
-            <p className="mt-5 text-sm leading-relaxed text-zinc-300 sm:text-base">
-              {BIO_NARRATIVE.storyIntro}
-            </p>
+            <div className="mt-6 space-y-4 text-sm leading-relaxed text-zinc-300 sm:text-base">
+              <p>
+                SHINEE is a Las Vegas entertainer, model, digital content creator and Maxim Cover Girl semifinalist with over six years of experience in the city’s renowned nightlife industry.
+              </p>
+              <p>
+                Defined by sophisticated glamour, individuality and effortless playfulness, her signature presence is as captivating as her unmistakable blue eyes.
+              </p>
+              <p className="border-l-2 border-[#d4af37]/60 pl-4 text-white">
+                <strong className="text-[#f6e6b4]">SHINEELV.com</strong> is the official destination for her entertainment brand, bringing together nightlife appearances, social platforms and exclusive digital content.
+              </p>
+            </div>
 
-            <p className="mt-4 text-sm leading-relaxed text-zinc-300 sm:text-base">
-              Growing up surrounded by the dramatic open landscapes of Montana,
-              Shinee cultivated a strong sense of individuality, resilience, and
-              fearless ambition. Relocating to Las Vegas provided the perfect
-              canvas for her magnetic presence, where she seamlessly transitioned
-              into high-end glamour modeling, music, and digital entertainment.
-            </p>
+            {/* Signature Tagline Block */}
+            <div className="mt-6 rounded-2xl border border-[#d4af37]/35 bg-gradient-to-r from-[#d4af37]/15 to-transparent p-4">
+              <p className="font-serif text-base italic tracking-wide text-[#f6e6b4] sm:text-lg">
+                &ldquo;Beyond the lights. Beyond the ordinary.&rdquo;
+              </p>
+            </div>
 
             {/* Quick Stats Grid */}
             <div className="mt-8 grid grid-cols-2 gap-4 rounded-2xl border border-white/10 bg-[#0e0e12] p-5 sm:grid-cols-4">
@@ -201,15 +209,13 @@ export default function BioPage() {
 
           <div className="luxury-card rounded-3xl p-6 sm:p-8">
             <div className="flex h-12 w-12 items-center justify-center rounded-2xl border border-[#d4af37]/50 bg-[#d4af37]/15">
-              <Music className="h-5 w-5 text-[#d4af37]" />
+              <Crown className="h-5 w-5 text-[#d4af37]" />
             </div>
             <h3 className="font-serif mt-5 text-xl font-bold text-white">
-              Music &amp; Entertainment
+              Vegas Nightlife &amp; Entertainment
             </h3>
             <p className="mt-2 text-xs leading-relaxed text-zinc-400">
-              An active creative pursuing music production, performance, and
-              dynamic artistic expression in the entertainment capital of the
-              world.
+              Over six years of established experience in Las Vegas&apos;s world-renowned nightlife industry, bringing together high-profile appearances and digital content.
             </p>
           </div>
 
