@@ -33,23 +33,23 @@ const HERO_PERSONAS = [
   {
     id: "jmj-era",
     handle: "@jmj.era",
-    label: "Editorial & High-Fashion Modeling",
-    location: "Penthouse Couture • Las Vegas",
-    mainImage: "/images/editorial/shinee-cobalt-evening.jpg",
-    secondaryImage: "/images/editorial/shinee-diamond-pendant.jpg",
+    label: "Stage Allure & High-Fashion Modeling",
+    location: "Las Vegas Stage • The Strip",
+    mainImage: "/images/editorial/shinee-stage-pole.jpg",
+    secondaryImage: "/images/editorial/shinee-leopard-neon.jpg",
     quote:
-      "Radiating confidence and allure in custom sapphire silk — Featured in Maxim's 2025 Noir Collector Series.",
+      "Defined by sophisticated glamour, captivating blue eyes, and over six years of Las Vegas stage dominance.",
     instagramUrl: SOCIAL_HANDLES.modeling.url,
   },
   {
     id: "shinee-lv",
     handle: "@shinee.lv",
-    label: "Las Vegas Luxury & Resort Lifestyle",
-    location: "Private Oasis • Sin City",
-    mainImage: "/images/editorial/shinee-poolside-resort.jpg",
-    secondaryImage: "/images/editorial/shinee-villa-swimwear.jpg",
+    label: "Las Vegas Nightlife & Resort Lifestyle",
+    location: "Electric Oasis • Sin City",
+    mainImage: "/images/editorial/shinee-leopard-neon.jpg",
+    secondaryImage: "/images/editorial/shinee-stage-pole.jpg",
     quote:
-      "Blending Montana roots with the electric pulse of Las Vegas — Featured on Page 22 of Maxim Next.",
+      "Montana born. Vegas established. Unmistakably SHINEE — Beyond the lights. Beyond the ordinary.",
     instagramUrl: SOCIAL_HANDLES.lifestyle.url,
   },
 ];
@@ -520,8 +520,8 @@ export default function HomePage() {
 
               <div className="relative aspect-[4/5] w-full overflow-hidden rounded-2xl border border-[#d4af37]/40 bg-black lg:col-span-5">
                 <Image
-                  src="/images/editorial/shinee-glamour-pose.jpg"
-                  alt="Shinee Biography Portrait"
+                  src="/images/editorial/shinee-stage-pole.jpg"
+                  alt="Shinee Biography Portrait — Las Vegas Stage"
                   fill
                   sizes="(max-width: 1024px) 100vw, 40vw"
                   className="object-cover object-top"

@@ -65,13 +65,13 @@ export default function OnlyFansExitModal({
         </button>
 
         {/* Visual Teaser Header */}
-        <div className="relative h-40 w-full overflow-hidden border-b border-[#d4af37]/25">
+        <div className="relative h-44 w-full overflow-hidden border-b border-[#d4af37]/25">
           <Image
-            src="/images/editorial/shinee-cobalt-evening.jpg"
+            src="/images/editorial/shinee-leopard-neon.jpg"
             alt="Shinee VIP Portal Destination"
             fill
             priority
-            className="object-cover object-top brightness-75 contrast-110"
+            className="object-cover object-top brightness-85 contrast-110"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-[#0d0d10] via-[#0d0d10]/60 to-transparent" />
 

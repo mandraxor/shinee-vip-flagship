@@ -46,11 +46,11 @@ export default function AgeVerificationGate({
         {/* Atmospheric Top Banner Preview */}
         <div className="relative h-44 w-full overflow-hidden border-b border-[#d4af37]/20">
           <Image
-            src="/images/editorial/shinee-cobalt-evening.jpg"
+            src="/images/editorial/shinee-stage-pole.jpg"
             alt="Shinee — Maxim Cover Girl Semi-Finalist"
             fill
             priority
-            className=" object-cover object-top scale-105 brightness-75 contrast-110"
+            className="object-cover object-top scale-105 brightness-80 contrast-110"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-[#0c0c0f] via-[#0c0c0f]/55 to-transparent" />
 

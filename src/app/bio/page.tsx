@@ -50,8 +50,8 @@ export default function BioPage() {
         <div className="mt-14 grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-16">
           <div className="relative aspect-[3/4] w-full overflow-hidden rounded-3xl border border-[#d4af37]/45 bg-[#0e0e12] shadow-[0_20px_60px_rgba(0,0,0,0.85)] lg:col-span-5">
             <Image
-              src="/images/editorial/shinee-glamour-pose.jpg"
-              alt="Shinee Glamour Portrait"
+              src="/images/editorial/shinee-stage-pole.jpg"
+              alt="Shinee — Las Vegas Entertainer & Glamour Model"
               fill
               priority
               sizes="(max-width: 1024px) 100vw, 40vw"
@@ -150,10 +150,10 @@ export default function BioPage() {
               </div>
             </div>
 
-            <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl border border-white/10 bg-black lg:col-span-4">
+            <div className="relative aspect-[3/4] w-full overflow-hidden rounded-2xl border border-white/10 bg-black lg:col-span-4">
               <Image
-                src="/images/editorial/shinee-sapphire-profile.jpg"
-                alt="Maxim Feature Profile"
+                src="/images/editorial/shinee-leopard-neon.jpg"
+                alt="Shinee — Maxim Feature & Signature Neon Series"
                 fill
                 sizes="(max-width: 1024px) 100vw, 35vw"
                 className="object-cover object-top"

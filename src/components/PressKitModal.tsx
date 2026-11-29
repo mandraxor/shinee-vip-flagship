@@ -61,8 +61,8 @@ export default function PressKitModal() {
               <div className="grid grid-cols-1 items-center gap-6 rounded-2xl border border-white/10 bg-white/[0.02] p-5 sm:grid-cols-12">
                 <div className="relative aspect-[3/4] w-full overflow-hidden rounded-xl border border-[#d4af37]/40 sm:col-span-4">
                   <Image
-                    src="/images/editorial/shinee-diamond-pendant.jpg"
-                    alt="Shinee Press Headshot"
+                    src="/images/editorial/shinee-stage-pole.jpg"
+                    alt="Shinee Press Headshot — Las Vegas Stage"
                     fill
                     sizes="200px"
                     className="object-cover object-top"

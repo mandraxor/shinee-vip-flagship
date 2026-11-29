@@ -61,7 +61,7 @@ export default function VipConciergeWidget() {
             {/* Shinee Avatar with Pulse Indicator */}
             <div className="relative h-11 w-11 overflow-hidden rounded-full border-2 border-[#d4af37]">
               <Image
-                src="/images/editorial/shinee-diamond-pendant.jpg"
+                src="/images/editorial/shinee-stage-pole.jpg"
                 alt="Shinee Live VIP Concierge"
                 fill
                 sizes="50px"
@@ -101,7 +101,7 @@ export default function VipConciergeWidget() {
             <div className="flex items-center gap-3">
               <div className="relative h-10 w-10 overflow-hidden rounded-full border border-[#d4af37]">
                 <Image
-                  src="/images/editorial/shinee-diamond-pendant.jpg"
+                  src="/images/editorial/shinee-stage-pole.jpg"
                   alt="Shinee"
                   fill
                   sizes="40px"

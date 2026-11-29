@@ -18,23 +18,23 @@ const HERO_PERSONAS = [
   {
     id: "jmj-era",
     handle: "@jmj.era",
-    label: "Editorial & High-Fashion Modeling",
-    location: "Penthouse Couture • Las Vegas",
-    mainImage: "/images/editorial/shinee-cobalt-evening.jpg",
-    secondaryImage: "/images/editorial/shinee-diamond-pendant.jpg",
+    label: "Stage Allure & High-Fashion Modeling",
+    location: "Las Vegas Stage • The Strip",
+    mainImage: "/images/editorial/shinee-stage-pole.jpg",
+    secondaryImage: "/images/editorial/shinee-leopard-neon.jpg",
     quote:
-      "Radiating confidence and allure in custom sapphire silk — Featured in Maxim's 2025 Noir Collector Series.",
+      "Defined by sophisticated glamour, captivating blue eyes, and over six years of Las Vegas stage dominance.",
     instagramUrl: SOCIAL_HANDLES.modeling.url,
   },
   {
     id: "shinee-lv",
     handle: "@shinee.lv",
-    label: "Las Vegas Luxury & Resort Lifestyle",
-    location: "Private Oasis • Sin City",
-    mainImage: "/images/editorial/shinee-poolside-resort.jpg",
-    secondaryImage: "/images/editorial/shinee-villa-swimwear.jpg",
+    label: "Las Vegas Nightlife & Resort Lifestyle",
+    location: "Electric Oasis • Sin City",
+    mainImage: "/images/editorial/shinee-leopard-neon.jpg",
+    secondaryImage: "/images/editorial/shinee-stage-pole.jpg",
     quote:
-      "Blending Montana roots with the electric pulse of Las Vegas — Featured on Page 22 of Maxim Next.",
+      "Montana born. Vegas established. Unmistakably SHINEE — Beyond the lights. Beyond the ordinary.",
     instagramUrl: SOCIAL_HANDLES.lifestyle.url,
   },
 ];
