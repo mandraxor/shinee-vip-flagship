@@ -47,7 +47,7 @@ export default function DirectCtaFooter() {
           </p>
 
           {/* Primary Glowing Gold CTA */}
-          <div className="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
+          <div className="mt-8 flex items-center justify-center">
             <a
               href={VIP_PORTAL_URL}
               target="_blank"
@@ -58,14 +58,6 @@ export default function DirectCtaFooter() {
               <span>Enter VIP Portal (@shinee_69)</span>
               <ArrowUpRight className="h-5 w-5 stroke-[2.5]" />
             </a>
-
-            <Link
-              href="/menu"
-              className="inline-flex items-center justify-center gap-2 rounded-2xl border border-[#d4af37]/40 bg-white/[0.04] px-7 py-5 text-xs font-semibold tracking-[0.18em] text-[#f6e6b4] uppercase backdrop-blur-md transition hover:border-[#d4af37] hover:bg-[#d4af37]/10"
-            >
-              <span>Explore VIP Services Menu</span>
-              <ArrowUpRight className="h-4 w-4" />
-            </Link>
           </div>
 
           {/* Direct Social Handle Cards */}
@@ -153,8 +145,6 @@ export default function DirectCtaFooter() {
           <Link href="/gallery" className="hover:text-[#f6e6b4]">Visual Gallery</Link>
           <span>•</span>
           <Link href="/bio" className="hover:text-[#f6e6b4]">Biography</Link>
-          <span>•</span>
-          <Link href="/menu" className="hover:text-[#f6e6b4]">VIP Menu</Link>
           <span>•</span>
           <a
             href={VIP_PORTAL_URL}

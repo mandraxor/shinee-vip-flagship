@@ -6,7 +6,7 @@ export const SOCIAL_HANDLES = {
     handle: "@shinee_69",
     url: "https://onlyfans.com/shinee_69",
     badge: "Top 0.1% Verified Creator",
-    description: "Daily uncensored 4K drops, private DM access & custom video requests.",
+    description: "One simple subscription for daily uncensored 4K drops, full archive access & direct DM connection.",
   },
   modeling: {
     label: "Editorial & High Fashion",
@@ -529,59 +529,6 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
       resolution: "4K Video & Live Drops",
       exclusiveBadge: "DIRECT 1-ON-1",
     },
-  },
-];
-
-export interface VIPMenuItem {
-  category: string;
-  title: string;
-  description: string;
-  turnaround: string;
-  deliverable: string;
-  badge: string;
-  url: string;
-}
-
-export const VIP_MENU_ITEMS: VIPMenuItem[] = [
-  {
-    category: "Custom Content",
-    title: "Bespoke Themed Photoshoot",
-    description:
-      "A dedicated, customized 15-to-30 photo set styled to your exact preference (lingerie, haute couture, luxury swimwear, or casual glam) with your name handwritten on the final signature frame.",
-    turnaround: "48 to 72 Hours",
-    deliverable: "High-Res 4K Digital Package (Raw + Retouched)",
-    badge: "High Demand",
-    url: VIP_PORTAL_URL,
-  },
-  {
-    category: "Private Interaction",
-    title: "1-on-1 Video Chat & Private Lounge",
-    description:
-      "An intimate, uninterrupted 1-on-1 private video conversation directly with Shinee from her Las Vegas skyline suite. Real, personal, and completely private.",
-    turnaround: "Scheduled by Appointment",
-    deliverable: "Private 15 to 45 min Session",
-    badge: "Intimate Access",
-    url: VIP_PORTAL_URL,
-  },
-  {
-    category: "Personal Dedication",
-    title: "Personalized Video & Voice Notes",
-    description:
-      "Celebrate your birthday, milestone, or special evening with a custom, intimate 4K video message and voice clip recorded specifically for you.",
-    turnaround: "24 Hours",
-    deliverable: "4K Video File + HQ Audio",
-    badge: "Fast Delivery",
-    url: VIP_PORTAL_URL,
-  },
-  {
-    category: "Commercial & Sponsorship",
-    title: "Brand Collaboration & Modeling Bookings",
-    description:
-      "High-impact editorial modeling, luxury product placement, fashion house campaigns, and red carpet appearances across Las Vegas, Los Angeles, and Miami.",
-    turnaround: "Project Based",
-    deliverable: "Commercial Usage Rights & Promotion",
-    badge: "Direct Booking",
-    url: VIP_PORTAL_URL,
   },
 ];
 

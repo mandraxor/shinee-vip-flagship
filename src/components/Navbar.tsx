@@ -13,7 +13,6 @@ import {
   BookOpen,
   Image as ImageIcon,
   User,
-  Flame,
   Home,
 } from "lucide-react";
 import { VIP_PORTAL_URL } from "@/data/shineeData";
@@ -25,7 +24,6 @@ const NAV_LINKS = [
   { href: "/press", label: "Maxim Press", icon: BookOpen },
   { href: "/gallery", label: "Gallery", icon: ImageIcon },
   { href: "/bio", label: "Bio", icon: User },
-  { href: "/menu", label: "VIP Menu", icon: Flame },
 ];
 
 export default function Navbar() {

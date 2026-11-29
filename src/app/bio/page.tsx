@@ -248,12 +248,6 @@ export default function BioPage() {
           </div>
 
           <div className="flex flex-wrap items-center gap-3">
-            <Link
-              href="/menu"
-              className="rounded-xl border border-white/20 bg-white/[0.04] px-5 py-3 text-xs font-semibold tracking-wider text-white uppercase hover:border-[#d4af37]"
-            >
-              Commercial Menu
-            </Link>
             <a
               href={VIP_PORTAL_URL}
               target="_blank"

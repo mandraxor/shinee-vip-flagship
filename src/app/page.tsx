@@ -546,7 +546,7 @@ export default function HomePage() {
               Exclusive VIP <span className="gold-shimmer-text italic">All-Access</span>
             </h2>
             <p className="mx-auto mt-3 max-w-xl text-sm text-zinc-300">
-              One unified private sanctuary on OnlyFans — unlock 500+ 4K photo sets, daily Las Vegas updates, and direct 1-on-1 messaging. Move your cursor across the keycard below to inspect your invitation.
+              One simple OnlyFans subscription — unlock 500+ 4K photo sets, daily Las Vegas updates, and direct 1-on-1 messaging. Move your cursor across the keycard below to inspect your invitation.
             </p>
           </div>
 
@@ -555,7 +555,7 @@ export default function HomePage() {
             <BespokeVipBlackCard />
           </div>
 
-          <div className="flex flex-col items-center justify-center gap-5">
+          <div className="flex flex-col items-center justify-center">
             <a
               href={VIP_PORTAL_URL}
               target="_blank"
@@ -566,14 +566,6 @@ export default function HomePage() {
               <span>Join VIP Portal (@shinee_69)</span>
               <ArrowUpRight className="h-4 w-4 stroke-[2.5]" />
             </a>
-
-            <Link
-              href="/menu"
-              className="inline-flex items-center gap-2 text-xs font-semibold tracking-[0.18em] text-[#d4af37] uppercase hover:underline"
-            >
-              <span>View Bespoke Custom Content &amp; Services Menu</span>
-              <ChevronRight className="h-4 w-4" />
-            </Link>
           </div>
         </div>
       </section>

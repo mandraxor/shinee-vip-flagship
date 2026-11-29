@@ -8,7 +8,7 @@ const TESTIMONIALS = [
     author: "Alexander V.",
     role: "Verified VIP Subscriber • Las Vegas",
     quote:
-      "Shinee is in a league of her own. Her custom photoshoots are cinematic quality, and her direct messaging is warm, real, and refreshingly personal. Worth every single moment.",
+      "Shinee is in a league of her own. Her exclusive photoshoots are cinematic quality, and her direct messaging is warm, real, and refreshingly personal. Worth every single moment.",
     rating: 5,
     date: "Verified VIP Patron",
   },

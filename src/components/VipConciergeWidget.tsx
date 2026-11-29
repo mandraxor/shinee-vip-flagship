@@ -17,10 +17,9 @@ import { useAgeGate } from "@/components/AgeGateProvider";
 import { VIP_PORTAL_URL } from "@/data/shineeData";
 
 const SUGGESTED_INQUIRIES = [
-  "Unlock VIP All-Access Vault (500+ Sets)",
-  "Request Custom Photoshoot or 4K Video",
-  "Schedule Private 1-on-1 Video Call",
-  "Brand Sponsorship & Commercial Booking",
+  "Join Shinee's Official OnlyFans (@shinee_69)",
+  "Unlock Full 4K Uncensored Photo & Video Vault",
+  "Chat 1-on-1 Directly with Shinee on OnlyFans",
 ];
 
 export default function VipConciergeWidget() {
@@ -167,9 +166,9 @@ export default function VipConciergeWidget() {
                 Hey love! Welcome to my private digital flagship. ✨
               </p>
               <p className="mt-2 text-zinc-300">
-                I personally reply to all direct messages on my VIP portal.
-                Whether you want to unlock my full 4K uncensored vault, request a
-                bespoke photoshoot, or chat 1-on-1, what can I curate for you today?
+                I personally reply to all direct messages on my OnlyFans. One
+                simple subscription unlocks my full 4K uncensored vault, daily
+                Las Vegas updates, and direct 1-on-1 chat.
               </p>
               <span className="mt-2 block text-right text-[9px] text-zinc-500">
                 Just now • Las Vegas Skyline Suite

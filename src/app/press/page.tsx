@@ -348,12 +348,6 @@ export default function PressPage() {
 
             <div className="flex flex-wrap items-center gap-3">
               <PressKitModal />
-              <Link
-                href="/menu"
-                className="rounded-xl border border-[#d4af37]/50 bg-white/[0.04] px-5 py-3.5 text-xs font-semibold tracking-[0.16em] text-[#f6e6b4] uppercase transition hover:bg-[#d4af37]/15"
-              >
-                Commercial Menu
-              </Link>
               <a
                 href={VIP_PORTAL_URL}
                 target="_blank"
