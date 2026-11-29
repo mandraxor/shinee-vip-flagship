@@ -23,7 +23,6 @@ import {
   SOCIAL_HANDLES,
   MAXIM_FEATURES,
   GALLERY_PHOTOS,
-  VIP_TIERS,
 } from "@/data/shineeData";
 import LuxuryTestimonials from "@/components/LuxuryTestimonials";
 import EditorialMarquee from "@/components/EditorialMarquee";
@@ -535,86 +534,44 @@ export default function HomePage() {
       {/* 5.5 DISCREET PATRON & INDUSTRY TESTIMONIALS */}
       <LuxuryTestimonials />
 
-      {/* 6. VIP MEMBERSHIP TIERS & INTERACTIVE 3D CENTURION BLACK CARD */}
+      {/* 6. EXCLUSIVE VIP ALL-ACCESS & INTERACTIVE 3D CENTURION BLACK CARD */}
       <section className="relative z-10 border-t border-white/10 bg-[#09090c] py-20 sm:py-28">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <span className="inline-flex items-center gap-2 rounded-full border border-[#d4af37]/40 bg-[#d4af37]/10 px-4 py-1 text-[10px] font-bold tracking-[0.24em] text-[#f6e6b4] uppercase">
               <Crown className="h-3.5 w-3.5 text-[#d4af37]" />
-              Exclusive Access Architecture
+              Official VIP Portal • @shinee_69
             </span>
             <h2 className="font-serif mt-4 text-4xl font-semibold tracking-tight text-white sm:text-5xl">
-              VIP Membership <span className="gold-shimmer-text italic">Tiers</span>
+              Exclusive VIP <span className="gold-shimmer-text italic">All-Access</span>
             </h2>
             <p className="mx-auto mt-3 max-w-xl text-sm text-zinc-300">
-              Designed for luxury connoisseurs, high-fashion collectors, and private patrons.Move your cursor across the keycard below to inspect your invitation.
+              One unified private sanctuary on OnlyFans — unlock 500+ 4K photo sets, daily Las Vegas updates, and direct 1-on-1 messaging. Move your cursor across the keycard below to inspect your invitation.
             </p>
           </div>
 
           {/* Interactive 3D Specular VIP Keycard */}
-          <div className="mt-10 mb-14">
+          <div className="mt-10 mb-12">
             <BespokeVipBlackCard />
           </div>
 
-          <div className="mt-12 grid grid-cols-1 gap-8 lg:grid-cols-3">
-            {VIP_TIERS.map((tier) => (
-              <div
-                key={tier.id}
-                className={`luxury-card relative flex flex-col justify-between overflow-hidden rounded-3xl p-6 sm:p-8 ${
-                  tier.isPopular ? "border-[#d4af37] shadow-[0_0_40px_rgba(212,175,55,0.22)]" : ""
-                }`}
-              >
-                {tier.isPopular && (
-                  <div className="absolute top-0 right-0 rounded-bl-2xl bg-gradient-to-r from-[#b48a28] to-[#d4af37] px-4 py-1 text-[10px] font-extrabold tracking-[0.18em] text-[#0a0a0a] uppercase">
-                    {tier.badge}
-                  </div>
-                )}
-                <div>
-                  <h3 className="font-serif text-2xl font-bold text-white">
-                    {tier.name}
-                  </h3>
-                  <p className="mt-2 text-xs leading-relaxed text-zinc-400">
-                    {tier.tagline}
-                  </p>
-                  <div className="mt-4 border-y border-white/10 py-3 text-xs font-semibold tracking-[0.14em] text-[#d4af37] uppercase">
-                    {tier.priceDescriptor}
-                  </div>
+          <div className="flex flex-col items-center justify-center gap-5">
+            <a
+              href={VIP_PORTAL_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="luxury-gold-btn inline-flex items-center justify-center gap-2.5 rounded-2xl px-8 py-4 text-xs font-extrabold tracking-[0.2em] text-[#0a0a0a] uppercase sm:text-sm"
+            >
+              <Sparkles className="h-4 w-4 fill-[#0a0a0a]" />
+              <span>Join VIP Portal (@shinee_69)</span>
+              <ArrowUpRight className="h-4 w-4 stroke-[2.5]" />
+            </a>
 
-                  <ul className="mt-6 space-y-3 text-xs text-zinc-300">
-                    {tier.features.map((feature, i) => (
-                      <li key={i} className="flex items-start gap-2.5">
-                        <CheckCircle2 className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#d4af37]" />
-                        <span>{feature}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-
-                <div className="mt-8">
-                  <a
-                    href={tier.destinationUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className={`flex w-full items-center justify-center gap-2 rounded-xl py-3.5 text-xs font-bold tracking-[0.18em] uppercase transition ${
-                      tier.isPopular
-                        ? "luxury-gold-btn text-[#0a0a0a]"
-                        : "border border-[#d4af37]/50 bg-white/[0.04] text-[#f6e6b4] hover:bg-[#d4af37] hover:text-black"
-                    }`}
-                  >
-                    <span>{tier.ctaText}</span>
-                    <ArrowUpRight className="h-4 w-4" />
-                  </a>
-                </div>
-              </div>
-            ))}
-          </div>
-
-          <div className="mt-10 text-center">
             <Link
               href="/menu"
               className="inline-flex items-center gap-2 text-xs font-semibold tracking-[0.18em] text-[#d4af37] uppercase hover:underline"
             >
-              <span>View Bespoke Custom Content &amp; Collaboration Menu</span>
+              <span>View Bespoke Custom Content &amp; Services Menu</span>
               <ChevronRight className="h-4 w-4" />
             </Link>
           </div>

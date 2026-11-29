@@ -6,15 +6,15 @@ import { Star, ShieldCheck, Quote, Sparkles } from "lucide-react";
 const TESTIMONIALS = [
   {
     author: "Alexander V.",
-    tier: "High-Roller Private Member • Las Vegas",
+    role: "Verified VIP Subscriber • Las Vegas",
     quote:
-      "Shinee is in a league of her own. Her custom photoshoots are cinematic quality, and her direct messaging is warm, real, and refreshingly personal. Worth every single tier.",
+      "Shinee is in a league of her own. Her custom photoshoots are cinematic quality, and her direct messaging is warm, real, and refreshingly personal. Worth every single moment.",
     rating: 5,
     date: "Verified VIP Patron",
   },
   {
     author: "JMJ Fashion Archive",
-    tier: "Editorial Creative Director • Miami / Vegas",
+    role: "Editorial Creative Director • Miami / Vegas",
     quote:
       "Working with Shinee on the Maxim feature sets was effortless. Her camera intuition, sculpted poise, and natural magnetism make her one of the most compelling models in modern glamour.",
     rating: 5,
@@ -22,7 +22,7 @@ const TESTIMONIALS = [
   },
   {
     author: "Christian M.",
-    tier: "Diamond Inner Circle Patron • Los Angeles",
+    role: "Verified VIP Patron • Los Angeles",
     quote:
       "The uncensored 4K archives exceed any expectation. You can see the dedication she puts into her daily Las Vegas updates. A true Maxim goddess.",
     rating: 5,
@@ -82,7 +82,7 @@ export default function LuxuryTestimonials() {
                 <p className="font-serif text-sm font-bold text-white">
                   {item.author}
                 </p>
-                <p className="text-[10px] text-zinc-400">{item.tier}</p>
+                <p className="text-[10px] text-zinc-400">{item.role}</p>
               </div>
             </div>
           ))}

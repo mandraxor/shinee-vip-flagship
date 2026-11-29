@@ -48,21 +48,21 @@ const PACKAGES = [
     name: "15-Photo 4K Ultra-HD Master Package",
     type: "Digital Photography",
     icon: Camera,
-    baseValue: "$45 Tier Value",
+    baseValue: "Starting at $45",
   },
   {
     id: "pkg-video",
     name: "30-Photo Set + 60fps 4K Cinema Reel",
     type: "Photo & Video",
     icon: Video,
-    baseValue: "$75 Tier Value",
+    baseValue: "Starting at $75",
   },
   {
     id: "pkg-call",
     name: "Private 30-Min 1-on-1 Video Call Lounge",
     type: "Live Experience",
     icon: Crown,
-    baseValue: "$100 Tier Value",
+    baseValue: "Starting at $100",
   },
 ];
 
@@ -288,7 +288,7 @@ export default function InteractiveExperienceBuilder() {
 
               <div className="border-t border-white/10 pt-4">
                 <div className="flex items-center justify-between text-xs">
-                  <span className="text-zinc-400">Estimated Value Tier:</span>
+                  <span className="text-zinc-400">Estimated Rate:</span>
                   <span className="font-serif text-lg font-bold text-[#f6e6b4]">
                     {currentPkgObj.baseValue}
                   </span>

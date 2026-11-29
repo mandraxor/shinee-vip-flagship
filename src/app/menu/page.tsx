@@ -17,7 +17,6 @@ import {
   Star,
 } from "lucide-react";
 import {
-  VIP_TIERS,
   VIP_MENU_ITEMS,
   VIP_PORTAL_URL,
   SOCIAL_HANDLES,
@@ -74,78 +73,8 @@ export default function VIPMenuPage() {
           </div>
         </div>
 
-        {/* 1. MEMBERSHIP TIERS SECTION */}
-        <div className="mt-14">
-          <div className="text-center">
-            <span className="text-[10px] font-bold tracking-[0.2em] text-[#d4af37] uppercase">
-              Subscription Architecture
-            </span>
-            <h2 className="font-serif mt-1 text-3xl font-bold text-white sm:text-4xl">
-              Curated Membership Tiers
-            </h2>
-            <p className="mt-2 text-xs text-zinc-400">
-              Select the tier matching your desired level of exclusivity.
-            </p>
-          </div>
-
-          <div className="mt-10 grid grid-cols-1 gap-8 lg:grid-cols-3">
-            {VIP_TIERS.map((tier) => (
-              <div
-                key={tier.id}
-                className={`luxury-card relative flex flex-col justify-between overflow-hidden rounded-3xl p-6 sm:p-8 ${
-                  tier.isPopular
-                    ? "border-[#d4af37] shadow-[0_0_40px_rgba(212,175,55,0.22)]"
-                    : ""
-                }`}
-              >
-                {tier.isPopular && (
-                  <div className="absolute top-0 right-0 rounded-bl-2xl bg-gradient-to-r from-[#b48a28] to-[#d4af37] px-4 py-1 text-[10px] font-extrabold tracking-[0.18em] text-[#0a0a0a] uppercase">
-                    {tier.badge}
-                  </div>
-                )}
-                <div>
-                  <h3 className="font-serif text-2xl font-bold text-white">
-                    {tier.name}
-                  </h3>
-                  <p className="mt-2 text-xs leading-relaxed text-zinc-400">
-                    {tier.tagline}
-                  </p>
-                  <div className="mt-4 border-y border-white/10 py-3 text-xs font-semibold tracking-[0.14em] text-[#d4af37] uppercase">
-                    {tier.priceDescriptor}
-                  </div>
-
-                  <ul className="mt-6 space-y-3.5 text-xs text-zinc-300">
-                    {tier.features.map((feature, i) => (
-                      <li key={i} className="flex items-start gap-2.5">
-                        <CheckCircle2 className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#d4af37]" />
-                        <span>{feature}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-
-                <div className="mt-8">
-                  <a
-                    href={tier.destinationUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className={`flex w-full items-center justify-center gap-2 rounded-xl py-4 text-xs font-bold tracking-[0.18em] uppercase transition ${
-                      tier.isPopular
-                        ? "luxury-gold-btn text-[#0a0a0a]"
-                        : "border border-[#d4af37]/50 bg-white/[0.04] text-[#f6e6b4] hover:bg-[#d4af37] hover:text-black"
-                    }`}
-                  >
-                    <span>{tier.ctaText}</span>
-                    <ArrowUpRight className="h-4 w-4" />
-                  </a>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-
         {/* 1.5 INTERACTIVE BESPOKE COMMISSION CONFIGURATOR */}
-        <div className="mt-20">
+        <div className="mt-14">
           <InteractiveExperienceBuilder />
         </div>
 

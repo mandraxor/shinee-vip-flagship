@@ -532,70 +532,6 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
   },
 ];
 
-export interface VIPTier {
-  id: string;
-  name: string;
-  tagline: string;
-  badge: string;
-  priceDescriptor: string;
-  isPopular?: boolean;
-  features: string[];
-  ctaText: string;
-  destinationUrl: string;
-}
-
-export const VIP_TIERS: VIPTier[] = [
-  {
-    id: "tier-all-access",
-    name: "VIP All-Access Pass",
-    tagline: "Instant access to Shinee's complete digital vault & daily photo sets.",
-    badge: "Most Popular Entry",
-    priceDescriptor: "Monthly VIP Membership",
-    isPopular: true,
-    features: [
-      "Immediate unlock of 500+ uncompressed 4K photo sets",
-      "Daily feed updates directly from Las Vegas shoots",
-      "Full uncensored Maxim outtakes & extended spreads",
-      "Exclusive access to BTS videos and travel vlogs",
-      "Direct direct messaging (DM) connection on OnlyFans",
-    ],
-    ctaText: "Join VIP Portal (@shinee_69)",
-    destinationUrl: VIP_PORTAL_URL,
-  },
-  {
-    id: "tier-diamond",
-    name: "Diamond Inner Circle",
-    tagline: "Priority 1-on-1 messaging, personalized content & audio notes.",
-    badge: "VIP Connoisseur",
-    priceDescriptor: "Inner Circle Experience",
-    features: [
-      "All VIP All-Access Pass perks included",
-      "Priority inbox placement for real-time 1-on-1 conversation",
-      "Monthly custom photo set shot exclusively for you",
-      "Direct voice notes & personalized video greeting",
-      "Early preview access to upcoming magazine spreads & projects",
-    ],
-    ctaText: "Unlock Diamond Access",
-    destinationUrl: VIP_PORTAL_URL,
-  },
-  {
-    id: "tier-high-roller",
-    name: "High-Roller Private Sanctum",
-    tagline: "Bespoke custom commissions, private video calls & VIP arrangements.",
-    badge: "Ultra Exclusive Tier",
-    priceDescriptor: "Bespoke Commission",
-    features: [
-      "All Diamond Inner Circle perks included",
-      "Custom photoshoots with outfit & creative consultation",
-      "Private 1-on-1 HD video calling sessions",
-      "Signed physical collector Maxim print delivered to your estate",
-      "Personalized dedication reels & direct VIP liaison",
-    ],
-    ctaText: "Inquire / Book Private Tier",
-    destinationUrl: VIP_PORTAL_URL,
-  },
-];
-
 export interface VIPMenuItem {
   category: string;
   title: string;
@@ -644,7 +580,7 @@ export const VIP_MENU_ITEMS: VIPMenuItem[] = [
       "High-impact editorial modeling, luxury product placement, fashion house campaigns, and red carpet appearances across Las Vegas, Los Angeles, and Miami.",
     turnaround: "Project Based",
     deliverable: "Commercial Usage Rights & Promotion",
-    badge: "Business Tier",
+    badge: "Direct Booking",
     url: VIP_PORTAL_URL,
   },
 ];

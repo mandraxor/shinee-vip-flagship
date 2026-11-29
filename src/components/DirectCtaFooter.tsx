@@ -63,7 +63,7 @@ export default function DirectCtaFooter() {
               href="/menu"
               className="inline-flex items-center justify-center gap-2 rounded-2xl border border-[#d4af37]/40 bg-white/[0.04] px-7 py-5 text-xs font-semibold tracking-[0.18em] text-[#f6e6b4] uppercase backdrop-blur-md transition hover:border-[#d4af37] hover:bg-[#d4af37]/10"
             >
-              <span>Explore VIP Menu &amp; Tiers</span>
+              <span>Explore VIP Services Menu</span>
               <ArrowUpRight className="h-4 w-4" />
             </Link>
           </div>
@@ -154,7 +154,7 @@ export default function DirectCtaFooter() {
           <span>•</span>
           <Link href="/bio" className="hover:text-[#f6e6b4]">Biography</Link>
           <span>•</span>
-          <Link href="/menu" className="hover:text-[#f6e6b4]">VIP Menu &amp; Tiers</Link>
+          <Link href="/menu" className="hover:text-[#f6e6b4]">VIP Menu</Link>
           <span>•</span>
           <a
             href={VIP_PORTAL_URL}
