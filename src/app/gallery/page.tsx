@@ -13,7 +13,7 @@ import {
   GALLERY_PHOTOS,
   VIP_PORTAL_URL,
 } from "@/data/shineeData";
-import FullscreenGalleryViewer from "@/components/FullscreenGalleryViewer";
+import ImageLightbox from "@/components/ImageLightbox";
 
 const CATEGORIES = [
   "All",
@@ -26,9 +26,7 @@ const CATEGORIES = [
 export default function GalleryPage() {
   const [activeCategory, setActiveCategory] =
     useState<(typeof CATEGORIES)[number]>("All");
-  const [selectedPhotoIndex, setSelectedPhotoIndex] = useState<number | null>(
-    null
-  );
+  const [selectedIndex, setSelectedIndex] = useState<number | null>(null);
 
   const filteredPhotos =
     activeCategory === "All"
@@ -66,7 +64,7 @@ export default function GalleryPage() {
                 type="button"
                 onClick={() => {
                   setActiveCategory(cat);
-                  setSelectedPhotoIndex(null);
+                  setSelectedIndex(null);
                 }}
                 className={`cursor-pointer rounded-full px-5 py-2 text-xs font-semibold tracking-[0.16em] uppercase transition ${
                   activeCategory === cat
@@ -85,7 +83,7 @@ export default function GalleryPage() {
           {filteredPhotos.map((photo, index) => (
             <div
               key={photo.id}
-              onClick={() => setSelectedPhotoIndex(index)}
+              onClick={() => setSelectedIndex(index)}
               className="luxury-card group relative flex cursor-pointer flex-col overflow-hidden rounded-3xl p-3"
             >
               {/* Photo Frame */}
@@ -117,7 +115,7 @@ export default function GalleryPage() {
                     <Eye className="h-5 w-5 text-[#d4af37]" />
                   </div>
                   <span className="mt-3 rounded-full border border-[#d4af37]/50 bg-black/90 px-4 py-1 text-[10px] font-bold tracking-[0.18em] text-[#f6e6b4] uppercase">
-                    View Full Screen
+                    Inspect Full Photo
                   </span>
                 </div>
 
@@ -176,14 +174,15 @@ export default function GalleryPage() {
         </div>
       </div>
 
-      {/* Full-Screen Scrollable Gallery Viewer */}
-      {selectedPhotoIndex !== null && (
-        <FullscreenGalleryViewer
-          photos={filteredPhotos}
-          initialIndex={selectedPhotoIndex}
-          onClose={() => setSelectedPhotoIndex(null)}
-        />
-      )}
+      {/* Standalone Full-Screen Lightbox Overlay */}
+      <ImageLightbox
+        images={filteredPhotos.map((photo) => ({
+          src: photo.image,
+          alt: photo.title,
+        }))}
+        selectedIndex={selectedIndex}
+        onSelectIndex={setSelectedIndex}
+      />
     </div>
   );
 }

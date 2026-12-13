@@ -27,7 +27,7 @@ import {
 import LuxuryTestimonials from "@/components/LuxuryTestimonials";
 import EditorialMarquee from "@/components/EditorialMarquee";
 import BespokeVipBlackCard from "@/components/BespokeVipBlackCard";
-import FullscreenGalleryViewer from "@/components/FullscreenGalleryViewer";
+import ImageLightbox from "@/components/ImageLightbox";
 
 const HERO_PERSONAS = [
   {
@@ -63,9 +63,7 @@ const STATS = [
 
 export default function HomePage() {
   const [activePersonaIndex, setActivePersonaIndex] = useState(0);
-  const [fullscreenPhotoIndex, setFullscreenPhotoIndex] = useState<number | null>(
-    null
-  );
+  const [selectedIndex, setSelectedIndex] = useState<number | null>(null);
   const activePersona = HERO_PERSONAS[activePersonaIndex];
 
   return (
@@ -438,11 +436,10 @@ export default function HomePage() {
 
           <div className="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {GALLERY_PHOTOS.slice(0, 4).map((photo, index) => (
-              <button
+              <div
                 key={photo.id}
-                type="button"
-                onClick={() => setFullscreenPhotoIndex(index)}
-                className="luxury-card group relative cursor-pointer overflow-hidden rounded-2xl p-2.5 text-left"
+                onClick={() => setSelectedIndex(index)}
+                className="luxury-card group relative cursor-pointer overflow-hidden rounded-2xl p-2.5"
               >
                 <div className="relative aspect-[3/4] w-full overflow-hidden rounded-xl bg-[#0e0e12]">
                   <Image
@@ -453,13 +450,10 @@ export default function HomePage() {
                     className="object-cover object-top transition-transform duration-700 ease-out group-hover:scale-108"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-60 group-hover:opacity-90" />
-                  <div className="absolute top-3 left-3 flex items-center gap-2">
+                  <div className="absolute top-3 left-3">
                     <span className="rounded-full border border-[#d4af37]/50 bg-black/75 px-2.5 py-0.5 text-[9px] font-bold tracking-[0.16em] text-[#f6e6b4] uppercase">
                       {photo.category}
                     </span>
-                  </div>
-                  <div className="absolute top-3 right-3 flex h-7 w-7 items-center justify-center rounded-full border border-[#d4af37]/40 bg-black/75 text-[#f6e6b4] opacity-0 transition-opacity duration-300 group-hover:opacity-100">
-                    <Eye className="h-3.5 w-3.5" />
                   </div>
                   <div className="absolute inset-x-3 bottom-3">
                     <p className="font-serif text-sm font-semibold text-white">
@@ -470,19 +464,20 @@ export default function HomePage() {
                     </p>
                   </div>
                 </div>
-              </button>
+              </div>
             ))}
           </div>
         </div>
       </section>
 
-      {fullscreenPhotoIndex !== null && (
-        <FullscreenGalleryViewer
-          photos={GALLERY_PHOTOS}
-          initialIndex={fullscreenPhotoIndex}
-          onClose={() => setFullscreenPhotoIndex(null)}
-        />
-      )}
+      <ImageLightbox
+        images={GALLERY_PHOTOS.map((photo) => ({
+          src: photo.image,
+          alt: photo.title,
+        }))}
+        selectedIndex={selectedIndex}
+        onSelectIndex={setSelectedIndex}
+      />
 
       {/* 5. BIOGRAPHY & PROFILE SPOTLIGHT */}
       <section className="relative z-10 border-t border-white/10 py-20 sm:py-28">
