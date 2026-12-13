@@ -24,7 +24,7 @@ export default function AgeVerificationGate({
       role="dialog"
       aria-modal="true"
       aria-labelledby="age-gate-title"
-      className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6"
+      className="fixed inset-0 z-[100] flex items-center justify-center p-4 sm:p-6"
     >
       {/* Deep Obsidian + Heavy Blur Backdrop */}
       <div className="fixed inset-0 bg-[#050507]/92 backdrop-blur-2xl transition-opacity" />

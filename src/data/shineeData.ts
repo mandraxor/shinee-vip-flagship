@@ -219,8 +219,8 @@ export const TEASER_GALLERY: TeaserGalleryItem[] = [
     aspect: "tall",
     caption: "Members-only private residence shoot — playful, seductive, and completely uncensored.",
     mediaCount: "500+ Exclusive Media",
-    isLockedPreview: true,
-    exclusivityTag: "VIP MEMBERS ONLY",
+    isLockedPreview: false,
+    exclusivityTag: "PENTHOUSE SERIES",
   },
 ];
 
@@ -490,12 +490,12 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
     sourceHandle: "@shinee_69",
     caption: "Members-only private vault set featuring explicit behind-the-scenes camera angles.",
     aspect: "tall",
-    isLocked: true,
+    isLocked: false,
     meta: {
       location: "Private Suite Sanctuary",
-      outfit: "Uncensored / Members Only",
+      outfit: "Cobalt Silk Evening Gown",
       resolution: "Uncompressed 4K Vault",
-      exclusiveBadge: "VIP MEMBERS ONLY",
+      exclusiveBadge: "PENTHOUSE SERIES",
     },
   },
   {
@@ -506,12 +506,12 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
     sourceHandle: "@shinee_69",
     caption: "The full unreleased swimwear archive without print magazine redactions.",
     aspect: "tall",
-    isLocked: true,
+    isLocked: false,
     meta: {
       location: "Secluded Oasis Villa",
       outfit: "Exclusive Bikini & BTS Video",
       resolution: "4K Full Set + 60fps BTS",
-      exclusiveBadge: "VIP UNCENSORED",
+      exclusiveBadge: "LAGOON SERIES",
     },
   },
   {
@@ -522,12 +522,12 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
     sourceHandle: "@shinee_69",
     caption: "Personalized private video sessions and direct 1-on-1 photo drops.",
     aspect: "square",
-    isLocked: true,
+    isLocked: false,
     meta: {
       location: "Private Penthouse",
       outfit: "Ultra-Exclusive Midnight Look",
       resolution: "4K Video & Live Drops",
-      exclusiveBadge: "DIRECT 1-ON-1",
+      exclusiveBadge: "MIDNIGHT LOUNGE",
     },
   },
 ];

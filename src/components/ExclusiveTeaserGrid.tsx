@@ -3,7 +3,6 @@
 import React, { useState } from "react";
 import Image from "next/image";
 import {
-  Lock,
   Sparkles,
   ArrowUpRight,
   Flame,
@@ -89,11 +88,7 @@ export default function ExclusiveTeaserGrid() {
                   alt={item.title}
                   fill
                   sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                  className={`object-cover object-top transition-all duration-700 ease-out group-hover:scale-110 ${
-                    item.isLockedPreview
-                      ? "scale-105 brightness-75 contrast-110 blur-[2px] group-hover:blur-none"
-                      : ""
-                  }`}
+                  className="object-cover object-top transition-all duration-700 ease-out group-hover:scale-110"
                 />
 
                 {/* Gradient Vignette */}
@@ -109,25 +104,13 @@ export default function ExclusiveTeaserGrid() {
                   </span>
                 </div>
 
-                {/* Center VIP Vault Lock Badge (for locked teasers or on hover) */}
-                <div
-                  className={`absolute inset-0 flex flex-col items-center justify-center bg-black/45 p-4 text-center backdrop-blur-[2px] transition-opacity duration-300 ${
-                    item.isLockedPreview
-                      ? "opacity-100"
-                      : "opacity-0 group-hover:opacity-100"
-                  }`}
-                >
+                {/* Center Quick View Overlay */}
+                <div className="absolute inset-0 flex flex-col items-center justify-center bg-black/45 p-4 text-center opacity-0 backdrop-blur-[2px] transition-opacity duration-300 group-hover:opacity-100">
                   <div className="flex h-14 w-14 items-center justify-center rounded-full border border-[#d4af37] bg-[#0a0a0a]/90 shadow-[0_0_30px_rgba(212,175,55,0.55)] transition-transform duration-300 group-hover:scale-110">
-                    {item.isLockedPreview ? (
-                      <Lock className="h-5 w-5 text-[#d4af37]" />
-                    ) : (
-                      <Eye className="h-5 w-5 text-[#d4af37]" />
-                    )}
+                    <Eye className="h-5 w-5 text-[#d4af37]" />
                   </div>
                   <span className="mt-3 rounded-full border border-[#d4af37]/50 bg-black/85 px-4 py-1.5 text-[10px] font-extrabold tracking-[0.2em] text-[#f6e6b4] uppercase">
-                    {item.isLockedPreview
-                      ? "Unlock in VIP Portal"
-                      : "View Full Set on OnlyFans"}
+                    View Full Set on OnlyFans
                   </span>
                 </div>
 
