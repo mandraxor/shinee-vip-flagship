@@ -140,8 +140,6 @@ export default function DirectCtaFooter() {
         <div className="mt-12 flex flex-wrap items-center justify-center gap-6 border-b border-white/10 pb-8 text-xs font-semibold tracking-[0.18em] text-zinc-400 uppercase">
           <Link href="/" className="hover:text-[#f6e6b4]">Home</Link>
           <span>•</span>
-          <Link href="/press" className="hover:text-[#f6e6b4]">Maxim Press</Link>
-          <span>•</span>
           <Link href="/gallery" className="hover:text-[#f6e6b4]">Visual Gallery</Link>
           <span>•</span>
           <Link href="/bio" className="hover:text-[#f6e6b4]">Biography</Link>

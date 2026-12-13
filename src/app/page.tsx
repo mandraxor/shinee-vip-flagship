@@ -11,7 +11,6 @@ import {
   Camera,
   MapPin,
   CheckCircle2,
-  BookOpen,
   Eye,
   ShieldCheck,
   ChevronRight,
@@ -21,7 +20,6 @@ import {
 import {
   VIP_PORTAL_URL,
   SOCIAL_HANDLES,
-  MAXIM_FEATURES,
   GALLERY_PHOTOS,
 } from "@/data/shineeData";
 import LuxuryTestimonials from "@/components/LuxuryTestimonials";
@@ -56,7 +54,7 @@ const HERO_PERSONAS = [
 
 const STATS = [
   { label: "Maxim Status", value: "Semi-Finalist", sub: "2024 & 2025 Contender" },
-  { label: "Print Spreads", value: "Page 22", sub: "Verified Tearsheet Feature" },
+  { label: "Las Vegas Stage", value: "6+ Years", sub: "Established Entertainer" },
   { label: "Exclusive Media", value: "500+ Sets", sub: "4K Master Resolution" },
   { label: "Creator Status", value: "Top 0.1%", sub: "100% Direct Verified" },
 ];
@@ -147,11 +145,11 @@ export default function HomePage() {
                 </a>
 
                 <Link
-                  href="/press"
+                  href="/gallery"
                   className="inline-flex items-center justify-center gap-2.5 rounded-2xl border border-[#d4af37]/35 bg-white/[0.03] px-6 py-4.5 text-xs font-semibold tracking-[0.18em] text-[#f6e6b4] uppercase backdrop-blur-md transition hover:border-[#d4af37] hover:bg-[#d4af37]/10 sm:py-5"
                 >
-                  <BookOpen className="h-4 w-4 text-[#d4af37]" />
-                  <span>Explore Maxim Press</span>
+                  <Camera className="h-4 w-4 text-[#d4af37]" />
+                  <span>Explore Visual Gallery</span>
                 </Link>
               </div>
 
@@ -254,7 +252,7 @@ export default function HomePage() {
                   <div className="absolute top-4 left-4 right-4 flex items-center justify-between">
                     <span className="inline-flex items-center gap-1.5 rounded-full border border-[#d4af37]/50 bg-black/75 px-3.5 py-1 text-[10px] font-bold tracking-[0.18em] text-[#f6e6b4] uppercase backdrop-blur-md">
                       <Award className="h-3.5 w-3.5 text-[#d4af37]" />
-                      Maxim Page 22 Verified
+                      Maxim Semi-Finalist
                     </span>
                     <span className="rounded-full border border-white/20 bg-black/75 px-3 py-1 text-[10px] font-semibold tracking-[0.16em] text-white uppercase backdrop-blur-md">
                       {activePersona.handle}
@@ -331,84 +329,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 3. MAXIM PRESS TEASER SECTION */}
-      <section className="relative z-10 py-20 sm:py-28">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="flex flex-col items-start justify-between gap-6 sm:flex-row sm:items-end">
-            <div>
-              <div className="inline-flex items-center gap-2 rounded-full border border-[#d4af37]/40 bg-[#d4af37]/10 px-3.5 py-1 text-[10px] font-bold tracking-[0.24em] text-[#f6e6b4] uppercase">
-                <Award className="h-3.5 w-3.5 text-[#d4af37]" />
-                Verified Print Coverage
-              </div>
-              <h2 className="font-serif mt-4 text-4xl font-semibold tracking-tight text-white sm:text-5xl">
-                The <span className="gold-shimmer-text italic">Maxim</span>{" "}
-                Editorial Showcase
-              </h2>
-              <p className="mt-2 text-sm text-zinc-300">
-                Official tear-sheet spreads and verified international coverage.
-              </p>
-            </div>
-            <Link
-              href="/press"
-              className="inline-flex items-center gap-2 rounded-xl border border-[#d4af37]/40 bg-white/[0.03] px-5 py-3 text-xs font-semibold tracking-[0.16em] text-[#f6e6b4] uppercase transition hover:border-[#d4af37] hover:bg-[#d4af37]/10"
-            >
-              <span>View All 4 Maxim Spreads</span>
-              <ChevronRight className="h-4 w-4" />
-            </Link>
-          </div>
-
-          <div className="mt-10 grid grid-cols-1 gap-8 md:grid-cols-2">
-            {MAXIM_FEATURES.slice(0, 2).map((item) => (
-              <div
-                key={item.id}
-                className="luxury-card group flex flex-col justify-between overflow-hidden rounded-3xl p-5"
-              >
-                <div>
-                  <div className="mb-3 flex items-center justify-between text-[11px] text-[#f6e6b4]">
-                    <span className="font-semibold tracking-[0.18em] uppercase">
-                      {item.issueBadge}
-                    </span>
-                    <span className="text-zinc-400">{item.pageNumber}</span>
-                  </div>
-                  <div className="relative aspect-[16/10] w-full overflow-hidden rounded-2xl border border-white/10 bg-black">
-                    <Image
-                      src={item.spreadImage}
-                      alt={item.title}
-                      fill
-                      sizes="(max-width: 768px) 100vw, 50vw"
-                      className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"
-                    />
-                  </div>
-                  <h3 className="font-serif mt-4 text-2xl font-semibold text-white">
-                    {item.title}
-                  </h3>
-                  <p className="mt-2 text-xs italic text-zinc-300">
-                    &ldquo;{item.pullQuote}&rdquo;
-                  </p>
-                </div>
-                <div className="mt-5 flex items-center justify-between border-t border-white/10 pt-4">
-                  <Link
-                    href="/press"
-                    className="text-xs font-semibold tracking-[0.15em] text-[#f6e6b4] uppercase hover:underline"
-                  >
-                    Read Verbatim Article &rarr;
-                  </Link>
-                  <a
-                    href={VIP_PORTAL_URL}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1 rounded-lg border border-[#d4af37]/50 bg-[#d4af37]/15 px-3 py-1.5 text-[10px] font-bold tracking-[0.15em] text-[#f6e6b4] uppercase transition hover:bg-[#d4af37] hover:text-black"
-                  >
-                    <span>Unlock Uncensored Set</span>
-                    <ArrowUpRight className="h-3 w-3" />
-                  </a>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* 4. VISUAL GALLERY PREVIEW */}
       <section className="relative z-10 border-t border-white/10 bg-[#08080a] py-20 sm:py-28">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -422,7 +342,7 @@ export default function HomePage() {
                 The Visual <span className="gold-shimmer-text italic">Portfolio</span>
               </h2>
               <p className="mt-2 text-sm text-zinc-300">
-                Editorial couture, sun-drenched swimwear, and members-only vaults.
+                Editorial couture, sun-drenched swimwear, and Maxim feature photography.
               </p>
             </div>
             <Link
@@ -435,7 +355,7 @@ export default function HomePage() {
           </div>
 
           <div className="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            {GALLERY_PHOTOS.slice(0, 4).map((photo, index) => (
+            {GALLERY_PHOTOS.slice(0, 8).map((photo, index) => (
               <div
                 key={photo.id}
                 onClick={() => setSelectedIndex(index)}

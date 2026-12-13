@@ -132,11 +132,11 @@ export default function BioPage() {
 
               <div className="mt-6 flex flex-wrap gap-3">
                 <Link
-                  href="/press"
+                  href="/gallery"
                   className="inline-flex items-center gap-2 rounded-xl border border-[#d4af37]/60 bg-[#d4af37]/15 px-5 py-3 text-xs font-bold tracking-[0.16em] text-[#f6e6b4] uppercase transition hover:bg-[#d4af37] hover:text-black"
                 >
                   <Sparkles className="h-4 w-4" />
-                  <span>Inspect All Maxim Tearsheets</span>
+                  <span>Explore Maxim Editorial Photos</span>
                 </Link>
                 <a
                   href={VIP_PORTAL_URL}

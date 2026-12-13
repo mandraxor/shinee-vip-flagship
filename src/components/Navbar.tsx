@@ -10,7 +10,6 @@ import {
   ArrowUpRight,
   Menu,
   X,
-  BookOpen,
   Image as ImageIcon,
   User,
   Home,
@@ -21,7 +20,6 @@ import LuxuryAudioAmbience from "@/components/LuxuryAudioAmbience";
 
 const NAV_LINKS = [
   { href: "/", label: "Home", icon: Home },
-  { href: "/press", label: "Maxim Press", icon: BookOpen },
   { href: "/gallery", label: "Gallery", icon: ImageIcon },
   { href: "/bio", label: "Bio", icon: User },
 ];

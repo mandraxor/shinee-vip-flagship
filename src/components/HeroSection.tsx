@@ -232,7 +232,7 @@ export default function HeroSection() {
                 <div className="absolute top-4 left-4 right-4 flex items-center justify-between">
                   <span className="inline-flex items-center gap-1.5 rounded-full border border-[#d4af37]/50 bg-black/75 px-3.5 py-1 text-[10px] font-bold tracking-[0.18em] text-[#f6e6b4] uppercase backdrop-blur-md">
                     <Award className="h-3.5 w-3.5 text-[#d4af37]" />
-                    Maxim Page 22 Verified
+                    Maxim Semi-Finalist
                   </span>
                   <span className="rounded-full border border-white/20 bg-black/75 px-3 py-1 text-[10px] font-semibold tracking-[0.16em] text-white uppercase backdrop-blur-md">
                     {activePersona.handle}
